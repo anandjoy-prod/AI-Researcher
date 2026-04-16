@@ -1,0 +1,72 @@
+# ════════════════════════════════════════════════════════════════════════════
+# AI Research Assistant — Requirements
+# Install: pip install -r requirements.txt
+# Python : 3.10+
+# ════════════════════════════════════════════════════════════════════════════
+
+
+# ── CORE LANGCHAIN STACK ──────────────────────────────────────────────────────
+
+
+langchain==0.3.0
+langchain-core==0.3.2
+langchain-community==0.3.0
+langchain-openai==0.2.1
+
+
+
+# ── LANGGRAPH ─────────────────────────────────────────────────────────────────
+langgraph==0.2.28
+
+
+# ── LANGSMITH ─────────────────────────────────────────────────────────────────
+langsmith==0.1.117
+
+
+# ── LLM PROVIDERS ─────────────────────────────────────────────────────────────
+# OpenAI SDK — required by langchain-openai.
+# Also used under the hood when calling GitHub Models and HuggingFace
+# (both expose OpenAI-compatible endpoints).
+openai==1.45.0
+
+
+# ── SEARCH & RETRIEVAL TOOLS ──────────────────────────────────────────────────
+# Tavily — real-time web search API
+tavily-python==0.3.9
+
+# Wikipedia — encyclopedic background knowledge
+wikipedia==1.4.0
+
+# ArXiv — academic paper search
+arxiv==2.1.3
+
+
+# ── DATA VALIDATION ───────────────────────────────────────────────────────────
+# Used internally by LangChain and LangGraph for schema validation.
+pydantic==2.8.2
+
+
+# ── ENVIRONMENT CONFIG ────────────────────────────────────────────────────────
+# Loads .env file into os.environ on startup.
+python-dotenv==1.0.1
+
+
+# ── TERMINAL UI ───────────────────────────────────────────────────────────────
+# Rich panels, spinners, markdown rendering, and coloured output in main.py.
+rich==13.8.0
+
+
+# ── HTTP CLIENT ───────────────────────────────────────────────────────────────
+# Used by LangChain and OpenAI SDK under the hood.
+httpx==0.27.2
+requests==2.32.3
+
+
+# ── TESTING ───────────────────────────────────────────────────────────────────
+pytest==8.3.3
+pytest-asyncio==0.24.0
+
+
+# ── OPTIONAL: CODE COVERAGE ───────────────────────────────────────────────────
+# Uncomment to enable HTML coverage reports:
+# pytest-cov==5.0.0
